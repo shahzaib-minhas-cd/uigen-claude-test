@@ -1,0 +1,102 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e3]:
+    - generic [ref=e5]:
+      - heading "React Component Generator" [level=1] [ref=e7]
+      - generic [ref=e9]:
+        - generic [ref=e15]:
+          - generic [ref=e52]:
+            - generic [ref=e55]: Create a pricing card component with a title, price, features list, and a sign up button
+            - img [ref=e58]
+          - generic [ref=e92]:
+            - img [ref=e95]
+            - generic [ref=e100]:
+              - generic [ref=e103]: str_replace_editor
+              - separator [ref=e104]
+              - generic [ref=e107]: str_replace_editor
+              - separator [ref=e108]
+              - generic [ref=e109]:
+                - img [ref=e110]
+                - generic [ref=e112]: Generating...
+        - generic [ref=e23]:
+          - textbox "Describe the React component you want to create..." [disabled] [ref=e24]
+          - button [disabled] [ref=e25]:
+            - img [ref=e26]
+    - separator [ref=e29]
+    - generic [ref=e31]:
+      - generic [ref=e32]:
+        - tablist [ref=e34]:
+          - tab "Preview" [selected] [ref=e35]
+          - tab "Code" [ref=e36]
+        - generic [ref=e37]:
+          - button "Sign In" [ref=e38]
+          - button "Sign Up" [ref=e39]
+      - iframe [ref=e91]:
+        - generic [ref=f2e3]:
+          - generic [ref=f2e4]:
+            - generic [ref=f2e5]: Popular
+            - heading "Pro" [level=3] [ref=f2e6]
+            - generic [ref=f2e7]:
+              - generic [ref=f2e8]: $29
+              - generic [ref=f2e9]: /mo
+            - list [ref=f2e10]:
+              - listitem [ref=f2e11]:
+                - img [ref=f2e12]
+                - text: Up to 10 users
+              - listitem [ref=f2e14]:
+                - img [ref=f2e15]
+                - text: 100 GB storage
+              - listitem [ref=f2e17]:
+                - img [ref=f2e18]
+                - text: Priority support
+              - listitem [ref=f2e20]:
+                - img [ref=f2e21]
+                - text: Advanced analytics
+              - listitem [ref=f2e23]:
+                - img [ref=f2e24]
+                - text: Custom integrations
+            - button "Sign Up" [ref=f2e26] [cursor=pointer]
+          - generic [ref=f2e27]:
+            - heading "Starter" [level=3] [ref=f2e28]
+            - generic [ref=f2e29]:
+              - generic [ref=f2e30]: $9
+              - generic [ref=f2e31]: /mo
+            - list [ref=f2e32]:
+              - listitem [ref=f2e33]:
+                - img [ref=f2e34]
+                - text: Up to 3 users
+              - listitem [ref=f2e36]:
+                - img [ref=f2e37]
+                - text: 10 GB storage
+              - listitem [ref=f2e39]:
+                - img [ref=f2e40]
+                - text: Email support
+              - listitem [ref=f2e42]:
+                - img [ref=f2e43]
+                - text: Basic analytics
+            - button "Sign Up" [ref=f2e45] [cursor=pointer]
+          - generic [ref=f2e46]:
+            - heading "Enterprise" [level=3] [ref=f2e47]
+            - generic [ref=f2e48]:
+              - generic [ref=f2e49]: $99
+              - generic [ref=f2e50]: /mo
+            - list [ref=f2e51]:
+              - listitem [ref=f2e52]:
+                - img [ref=f2e53]
+                - text: Unlimited users
+              - listitem [ref=f2e55]:
+                - img [ref=f2e56]
+                - text: 1 TB storage
+              - listitem [ref=f2e58]:
+                - img [ref=f2e59]
+                - text: 24/7 phone support
+              - listitem [ref=f2e61]:
+                - img [ref=f2e62]
+                - text: All analytics
+              - listitem [ref=f2e64]:
+                - img [ref=f2e65]
+                - text: Custom integrations
+              - listitem [ref=f2e67]:
+                - img [ref=f2e68]
+                - text: Dedicated account manager
+            - button "Sign Up" [ref=f2e70] [cursor=pointer]
+  - alert [ref=e51]

@@ -1,0 +1,130 @@
+- generic [ref=e1]:
+  - generic [ref=e3]:
+    - generic [ref=e5]:
+      - heading "React Component Generator" [level=1] [ref=e7]
+      - generic [ref=e9]:
+        - generic [ref=e15]:
+          - generic [ref=e52]:
+            - generic [ref=e55]: Create a pricing card component with a title, price, features list, and a sign up button
+            - img [ref=e58]
+          - generic [ref=e92]:
+            - img [ref=e95]
+            - generic [ref=e100]:
+              - generic [ref=e103]: str_replace_editor
+              - separator [ref=e104]
+              - generic [ref=e107]: str_replace_editor
+              - separator [ref=e108]
+              - generic [ref=e113]:
+                - paragraph [ref=e114]: "The pricing card component is ready. Here's what was created:"
+                - paragraph [ref=e115]:
+                  - strong [ref=e116]:
+                    - code [ref=e1336]: /components/PricingCard.jsx
+                  - text: — A reusable card accepting
+                  - code [ref=e1337]: title
+                  - text: ","
+                  - code [ref=e1338]: price
+                  - text: ","
+                  - code [ref=e1339]: period
+                  - text: ","
+                  - code [ref=e1340]: features
+                  - text: (array),
+                  - code [ref=e1341]: ctaText
+                  - text: ", and"
+                  - code [ref=e1342]: highlighted
+                  - text: (boolean for the featured plan, which gets a "Popular" badge and prominent indigo styling).
+                - paragraph [ref=e124]:
+                  - strong [ref=e125]:
+                    - code [ref=e1343]: /App.jsx
+                  - text: "— Renders three cards in a centered row:"
+                  - strong [ref=e127]: Starter
+                  - text: ($9),
+                  - strong [ref=e128]: Pro
+                  - text: ($29, highlighted), and
+                  - strong [ref=e129]: Enterprise
+                  - text: ($99). Each card has a title, large price, feature list with check icons, and a sign-up button. Hover scaling and a smooth dark/indigo theme are applied throughout.
+        - generic [ref=e23]:
+          - textbox "Describe the React component you want to create..." [ref=e24]
+          - button [disabled] [ref=e25]:
+            - img [ref=e26]
+    - separator [ref=e29]
+    - generic [ref=e31]:
+      - generic [ref=e32]:
+        - tablist [ref=e34]:
+          - tab "Preview" [active] [selected] [ref=e35]
+          - tab "Code" [ref=e36]
+        - generic [ref=e37]:
+          - button "Sign In" [ref=e38]
+          - button "Sign Up" [ref=e39]
+      - iframe [ref=e1345]:
+        - generic [ref=f4e3]:
+          - generic [ref=f4e4]:
+            - generic [ref=f4e5]: Popular
+            - heading "Pro" [level=3] [ref=f4e6]
+            - generic [ref=f4e7]:
+              - generic [ref=f4e8]: $29
+              - generic [ref=f4e9]: /mo
+            - list [ref=f4e10]:
+              - listitem [ref=f4e11]:
+                - img [ref=f4e12]
+                - text: Up to 10 users
+              - listitem [ref=f4e14]:
+                - img [ref=f4e15]
+                - text: 100 GB storage
+              - listitem [ref=f4e17]:
+                - img [ref=f4e18]
+                - text: Priority support
+              - listitem [ref=f4e20]:
+                - img [ref=f4e21]
+                - text: Advanced analytics
+              - listitem [ref=f4e23]:
+                - img [ref=f4e24]
+                - text: Custom integrations
+            - button "Sign Up" [ref=f4e26] [cursor=pointer]
+          - generic [ref=f4e27]:
+            - heading "Starter" [level=3] [ref=f4e28]
+            - generic [ref=f4e29]:
+              - generic [ref=f4e30]: $9
+              - generic [ref=f4e31]: /mo
+            - list [ref=f4e32]:
+              - listitem [ref=f4e33]:
+                - img [ref=f4e34]
+                - text: Up to 3 users
+              - listitem [ref=f4e36]:
+                - img [ref=f4e37]
+                - text: 10 GB storage
+              - listitem [ref=f4e39]:
+                - img [ref=f4e40]
+                - text: Email support
+              - listitem [ref=f4e42]:
+                - img [ref=f4e43]
+                - text: Basic analytics
+            - button "Sign Up" [ref=f4e45] [cursor=pointer]
+          - generic [ref=f4e46]:
+            - heading "Enterprise" [level=3] [ref=f4e47]
+            - generic [ref=f4e48]:
+              - generic [ref=f4e49]: $99
+              - generic [ref=f4e50]: /mo
+            - list [ref=f4e51]:
+              - listitem [ref=f4e52]:
+                - img [ref=f4e53]
+                - text: Unlimited users
+              - listitem [ref=f4e55]:
+                - img [ref=f4e56]
+                - text: 1 TB storage
+              - listitem [ref=f4e58]:
+                - img [ref=f4e59]
+                - text: 24/7 phone support
+              - listitem [ref=f4e61]:
+                - img [ref=f4e62]
+                - text: All analytics
+              - listitem [ref=f4e64]:
+                - img [ref=f4e65]
+                - text: Custom integrations
+              - listitem [ref=f4e67]:
+                - img [ref=f4e68]
+                - text: Dedicated account manager
+            - button "Sign Up" [ref=f4e70] [cursor=pointer]
+  - alert [ref=e51]
+  - generic [ref=e562]:
+    - alert
+    - alert

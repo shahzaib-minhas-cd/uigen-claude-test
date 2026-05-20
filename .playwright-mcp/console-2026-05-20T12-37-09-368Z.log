@@ -1,0 +1,88 @@
+[     239ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_2ce9398a._.js:16383
+[     909ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_client_8f19e6fb._.js:14983
+[     972ms] [LOG] [Fast Refresh] done in 163ms @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_client_8f19e6fb._.js:14847
+[   13676ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_client_8f19e6fb._.js:14983
+[   13740ms] [LOG] [Fast Refresh] done in 165ms @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_client_8f19e6fb._.js:14847
+[   20732ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_client_8f19e6fb._.js:14983
+[   20831ms] [LOG] [Fast Refresh] done in 199ms @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_client_8f19e6fb._.js:14847
+[   29990ms] [WARNING] An iframe which has both allow-scripts and allow-same-origin for its sandbox attribute can escape its sandboxing. @ about:srcdoc:0
+[   30020ms] [WARNING] cdn.tailwindcss.com should not be used in production. To use Tailwind CSS in production, install it as a PostCSS plugin or use the Tailwind CLI: https://tailwindcss.com/docs/installation @ https://cdn.tailwindcss.com/:63
+[   30115ms] [ERROR] TypeError: testimonials.map is not a function
+    at App (blob:http://localhost:3000/a3eae3ee-70e7-41b5-9cf3-5380a87d8285:20:32)
+    at ze (https://esm.sh/react-dom@19.2.6/es2022/client.mjs:10:47846)
+    at _c (https://esm.sh/react-dom@19.2.6/es2022/client.mjs:10:70466)
+    at av (https://esm.sh/react-dom@19.2.6/es2022/client.mjs:10:80779)
+    at qv (https://esm.sh/react-dom@19.2.6/es2022/client.mjs:10:116269)
+    at $h (https://esm.sh/react-dom@19.2.6/es2022/client.mjs:10:115351)
+    at Jf (https://esm.sh/react-dom@19.2.6/es2022/client.mjs:10:115189)
+    at Dv (https://esm.sh/react-dom@19.2.6/es2022/client.mjs:10:112026)
+    at Rv (https://esm.sh/react-dom@19.2.6/es2022/client.mjs:10:123678)
+    at I (https://esm.sh/scheduler@0.27.0/es2022/scheduler.mjs:3:2059) @ https://esm.sh/react-dom@19.2.6/es2022/client.mjs:9
+[   30115ms] [ERROR] Error caught by boundary: TypeError: testimonials.map is not a function
+    at App (blob:http://localhost:3000/a3eae3ee-70e7-41b5-9cf3-5380a87d8285:20:32)
+    at ze (https://esm.sh/react-dom@19.2.6/es2022/client.mjs:10:47846)
+    at _c (https://esm.sh/react-dom@19.2.6/es2022/client.mjs:10:70466)
+    at av (https://esm.sh/react-dom@19.2.6/es2022/client.mjs:10:80779)
+    at qv (https://esm.sh/react-dom@19.2.6/es2022/client.mjs:10:116269)
+    at $h (https://esm.sh/react-dom@19.2.6/es2022/client.mjs:10:115351)
+    at Jf (https://esm.sh/react-dom@19.2.6/es2022/client.mjs:10:115189)
+    at Dv (https://esm.sh/react-dom@19.2.6/es2022/client.mjs:10:112026)
+    at Rv (https://esm.sh/react-dom@19.2.6/es2022/client.mjs:10:123678)
+    at I (https://esm.sh/scheduler@0.27.0/es2022/scheduler.mjs:3:2059) {componentStack: 
+    at App (blob:http://localhost:3000/a3eae3ee-7…:20:32)
+    at ErrorBoundary (about:srcdoc:110:9)} @ about:srcdoc:118
+[   39702ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_client_8f19e6fb._.js:14983
+[   39711ms] [LOG] [Fast Refresh] done in 110ms @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_client_8f19e6fb._.js:14847
+[   55498ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_client_8f19e6fb._.js:14983
+[   55605ms] [LOG] [Fast Refresh] done in 176ms @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_client_8f19e6fb._.js:14847
+[  144531ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_client_8f19e6fb._.js:14983
+[  144626ms] [LOG] [Fast Refresh] done in 194ms @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_client_8f19e6fb._.js:14847
+[  154806ms] [WARNING] An iframe which has both allow-scripts and allow-same-origin for its sandbox attribute can escape its sandboxing. @ about:srcdoc:0
+[  154906ms] [WARNING] cdn.tailwindcss.com should not be used in production. To use Tailwind CSS in production, install it as a PostCSS plugin or use the Tailwind CLI: https://tailwindcss.com/docs/installation @ https://cdn.tailwindcss.com/:63
+[  190201ms] [WARNING] An iframe which has both allow-scripts and allow-same-origin for its sandbox attribute can escape its sandboxing. @ about:srcdoc:0
+[  190210ms] [WARNING] cdn.tailwindcss.com should not be used in production. To use Tailwind CSS in production, install it as a PostCSS plugin or use the Tailwind CLI: https://tailwindcss.com/docs/installation @ https://cdn.tailwindcss.com/:63
+[  551754ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_client_8f19e6fb._.js:14983
+[  551801ms] [LOG] [Fast Refresh] done in 146ms @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_client_8f19e6fb._.js:14847
+[  677409ms] [WARNING] An iframe which has both allow-scripts and allow-same-origin for its sandbox attribute can escape its sandboxing. @ about:srcdoc:0
+[  677429ms] [WARNING] cdn.tailwindcss.com should not be used in production. To use Tailwind CSS in production, install it as a PostCSS plugin or use the Tailwind CLI: https://tailwindcss.com/docs/installation @ https://cdn.tailwindcss.com/:63
+[  707201ms] [WARNING] An iframe which has both allow-scripts and allow-same-origin for its sandbox attribute can escape its sandboxing. @ about:srcdoc:0
+[  707213ms] [WARNING] cdn.tailwindcss.com should not be used in production. To use Tailwind CSS in production, install it as a PostCSS plugin or use the Tailwind CLI: https://tailwindcss.com/docs/installation @ https://cdn.tailwindcss.com/:63
+[  707281ms] [ERROR] Failed to load app: SyntaxError: The requested module '@/data/inventory' does not provide an export named 'inventoryItems' @ about:srcdoc:164
+[  707281ms] [ERROR] Import map: {
+  "imports": {
+    "react": "https://esm.sh/react",
+    "react-dom": "https://esm.sh/react-dom@19",
+    "react-dom/client": "https://esm.sh/react-dom@19/client",
+    "react/jsx-runtime": "https://esm.sh/react@19/jsx-runtime",
+    "react/jsx-dev-runtime": "https://esm.sh/react@19/jsx-dev-runtime",
+    "/App.jsx": "blob:http://localhost:3000/6c980c03-7dbd-4852-a157-2d24ce885aef",
+    "App.jsx": "blob:http://localhost:3000/6c980c03-7dbd-4852-a157-2d24ce885aef",
+    "@/App.jsx": "blob:http://localhost:3000/6c980c03-7dbd-4852-a157-2d24ce885aef",
+    "/App": "blob:http://localhost:3000/6c980c03-7dbd-4852-a157-2d24ce885aef",
+    "App": "blob:http://localhost:3000/6c980c03-7dbd-4852-a157-2d24ce885aef",
+    "@/App": "blob:http://localhost:3000/6c980c03-7dbd-4852-a157-2d24ce885aef",
+    "/components/TestimonialCard.jsx": "blob:http://localhost:3000/f2a15963-9539-4fc7-b3c6-51a0d1f32864",
+    "components/TestimonialCard.jsx": "blob:http://localhost:3000/f2a15963-9539-4fc7-b3c6-51a0d1f32864",
+    "@/components/TestimonialCard.jsx": "blob:http://localhost:3000/f2a15963-9539-4fc7-b3c6-51a0d1f32864",
+    "/components/TestimonialCard": "blob:http://localhost:3000/f2a15963-9539-4fc7-b3c6-51a0d1f32864",
+    "components/TestimonialCard": "blob:http://localhost:3000/f2a15963-9539-4fc7-b3c6-51a0d1f32864",
+    "@/components/TestimonialCard": "blob:http://localhost:3000/f2a15963-9539-4fc7-b3c6-51a0d1f32864",
+    "/data/testimonials.js": "blob:http://localhost:3000/afd3c792-fb0f-4691-bf55-156358265225",
+    "data/testimonials.js": "blob:http://localhost:3000/afd3c792-fb0f-4691-bf55-156358265225",
+    "@/data/testimonials.js": "blob:http://localhost:3000/afd3c792-fb0f-4691-bf55-156358265225",
+    "/data/testimonials": "blob:http://localhost:3000/afd3c792-fb0f-4691-bf55-156358265225",
+    "data/testimonials": "blob:http://localhost:3000/afd3c792-fb0f-4691-bf55-156358265225",
+    "@/data/testimonials": "blob:http://localhost:3000/afd3c792-fb0f-4691-bf55-156358265225",
+    "/components/InventoryTable.jsx": "blob:http://localhost:3000/3abc9c97-899b-4384-8bfb-de366d7b51e3",
+    "components/InventoryTable.jsx": "blob:http://localhost:3000/3abc9c97-899b-4384-8bfb-de366d7b51e3",
+    "@/components/InventoryTable.jsx": "blob:http://localhost:3000/3abc9c97-899b-4384-8bfb-de366d7b51e3",
+    "/components/InventoryTable": "blob:http://localhost:3000/3abc9c97-899b-4384-8bfb-de366d7b51e3",
+    "components/InventoryTable": "blob:http://localhost:3000/3abc9c97-899b-4384-8bfb-de366d7b51e3",
+    "@/components/InventoryTable": "blob:http://localhost:3000/3abc9c97-899b-4384-8bfb-de366d7b51e3",
+    "@/data/inventory": "blob:http://localhost:3000/9cbf7872-ef9e-4ecf-b544-54aecf4260b4",
+    "/data/inventory": "blob:http://localhost:3000/9cbf7872-ef9e-4ecf-b544-54aecf4260b4",
+    "data/inventory": "blob:http://localhost:3000/9cbf7872-ef9e-4ecf-b544-54aecf4260b4"
+  }
+} @ about:srcdoc:165
+[  747866ms] [WARNING] An iframe which has both allow-scripts and allow-same-origin for its sandbox attribute can escape its sandboxing. @ about:srcdoc:0
+[  747875ms] [WARNING] cdn.tailwindcss.com should not be used in production. To use Tailwind CSS in production, install it as a PostCSS plugin or use the Tailwind CLI: https://tailwindcss.com/docs/installation @ https://cdn.tailwindcss.com/:63
