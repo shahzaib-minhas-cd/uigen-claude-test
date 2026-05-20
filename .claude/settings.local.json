@@ -30,7 +30,10 @@
       "Bash(git add *)",
       "Bash(git commit -m ' *)",
       "mcp__github__create_repository",
-      "Bash(git config *)"
+      "Bash(git config *)",
+      "Bash(git remote *)",
+      "Bash(git push *)",
+      "Bash(GIT_SSH_COMMAND=\"ssh -o StrictHostKeyChecking=accept-new -i /home/shahzaibminhas/.ssh/id_ed25519\" git push -u origin master)"
     ]
   },
   "enabledPlugins": {
