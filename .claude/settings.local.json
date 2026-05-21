@@ -33,7 +33,6 @@
       "Bash(git config *)",
       "Bash(git remote *)",
       "Bash(git push *)",
-      "Bash(GIT_SSH_COMMAND=\"ssh -o StrictHostKeyChecking=accept-new -i /home/shahzaibminhas/.ssh/id_ed25519\" git push -u origin master)",
       "mcp__github__list_pull_requests",
       "mcp__github__list_issues",
       "mcp__github__add_issue_comment"

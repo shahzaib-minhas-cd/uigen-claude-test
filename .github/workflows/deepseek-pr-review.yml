@@ -21,18 +21,25 @@ jobs:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           PR_NUMBER: ${{ github.event.pull_request.number }}
         run: |
+          set -eo pipefail
+
           DIFF=$(git diff origin/${{ github.base_ref }}...HEAD)
 
           REVIEW=$(curl -s https://api.deepseek.com/chat/completions \
             -H "Authorization: Bearer $DEEPSEEK_API_KEY" \
             -H "Content-Type: application/json" \
             -d "$(jq -n --arg diff "$DIFF" '{
-              model: "deepseek-v4-pro",
+              model: "deepseek-chat",
               messages: [
                 {role: "system", content: "You are a senior code reviewer. Review the diff for bugs, security issues, and code quality. Be concise. Use markdown. Reference file:line where relevant."},
                 {role: "user", content: $diff}
               ]
             }')" | jq -r '.choices[0].message.content')
+
+          if [ -z "$REVIEW" ]; then
+            echo "Error: REVIEW is empty, API call likely failed"
+            exit 1
+          fi
 
           gh pr comment $PR_NUMBER --body "## 🤖 DeepSeek Review
 
