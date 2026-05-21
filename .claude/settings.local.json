@@ -30,7 +30,12 @@
       "Bash(git add *)",
       "Bash(git commit -m ' *)",
       "mcp__github__create_repository",
-      "Bash(git config *)"
+      "Bash(git config *)",
+      "Bash(git remote *)",
+      "Bash(git push *)",
+      "mcp__github__list_pull_requests",
+      "mcp__github__list_issues",
+      "mcp__github__add_issue_comment"
     ]
   },
   "enabledPlugins": {
